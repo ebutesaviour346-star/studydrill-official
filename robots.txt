@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://studydrill.com.ng/sitemap.xml
